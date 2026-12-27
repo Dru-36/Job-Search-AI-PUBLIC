@@ -1,0 +1,13 @@
+.head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.head + p { margin-top: 10px; }
+.points :global(.badge) { white-space: normal; max-width: 100%; }
+.headline { margin: 0 0 8px; }
+.role { margin: 0; font-size: 15px; }
+.points { list-style: none; margin: 8px 0 0; padding: 0; }
+.points > li { padding: 10px 0; }
+.points summary, .add summary { cursor: pointer; color: var(--accent); font-size: 13px; font-weight: 550; padding: 6px 0; width: fit-content; }
+.add { padding-top: 2px; margin-top: 4px; }
+.form { margin: 6px 0 12px; }
+.form label { display: block; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
+@media (max-width: 640px) { .pair { grid-template-columns: minmax(0, 1fr); } }

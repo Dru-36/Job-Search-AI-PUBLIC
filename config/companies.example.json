@@ -1,0 +1,9 @@
+[
+  { "name": "Anthropic", "ats": "greenhouse", "board": "anthropic" },
+  { "name": "OpenAI", "ats": "ashby", "board": "openai" },
+  { "name": "Spotify", "ats": "lever", "board": "spotify" },
+  { "name": "Salesforce", "ats": "workday", "board": "salesforce.wd12/External_Career_Site", "country": "IN" },
+  { "name": "PwC", "ats": "workday", "board": "pwc.wd3/Global_Experienced_Careers", "country": "IN" },
+  { "name": "Bosch", "ats": "smartrecruiters", "board": "BoschGroup", "country": "IN" },
+  { "name": "ServiceNow", "ats": "smartrecruiters", "board": "ServiceNow", "country": "IN" }
+]

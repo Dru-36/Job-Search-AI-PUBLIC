@@ -1,0 +1,10 @@
+{
+  "boards": [
+    { "source": "remotive", "search": "product manager" },
+    { "source": "himalayas", "search": "product manager", "country": "IN", "pages": 4 },
+    { "source": "weworkremotely", "category": "remote-product-jobs" },
+    { "source": "remoteok" },
+    { "source": "mycareersfuture", "search": "product manager", "pages": 2 },
+    { "source": "arbeitnow", "pages": 3 }
+  ]
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Job Search AI</title>
+  <style>
+    /* Same colours as the app: every shade shares one hue (src/app/globals.css) */
+    :root { --h: 257; --bg: oklch(0.996 0.002 var(--h)); --text: oklch(0.23 0.02 var(--h)); --muted: oklch(0.455 0.025 var(--h)); --field: oklch(0.63 0.025 var(--h)); --accent: oklch(0.49 0.17 var(--h)); --focus: var(--accent); --bad: oklch(0.49 0.17 27); --good: oklch(0.46 0.11 152); color-scheme: light; }
+    @media (prefers-color-scheme: dark) { :root { --bg: oklch(0.24 0.017 var(--h)); --text: oklch(0.94 0.007 var(--h)); --muted: oklch(0.745 0.018 var(--h)); --field: oklch(0.56 0.026 var(--h)); --accent: oklch(0.54 0.17 var(--h)); --focus: oklch(0.78 0.105 var(--h)); --bad: oklch(0.78 0.115 27); --good: oklch(0.8 0.13 152); color-scheme: dark; } }
+    body { width: 340px; margin: 0; padding: 16px; font: 500 13px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--text); overflow-wrap: anywhere; }
+    h1 { font-size: 16px; margin: 0 0 10px; }
+    label { display: block; margin: 8px 0 3px; color: var(--muted); }
+    input[type=text], input[type=password] { width: 100%; box-sizing: border-box; padding: 6px 8px; font: inherit; border: 1px solid var(--field); border-radius: 8px; background: var(--bg); color: var(--text); }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+    .row { display: flex; gap: 8px; margin-top: 10px; align-items: center; }
+    button { padding: 6px 11px; font: inherit; font-weight: 600; white-space: nowrap; border-radius: 8px; border: 1px solid var(--field); background: var(--bg); color: var(--text); cursor: pointer; }
+    button.primary { background: var(--accent); border-color: var(--accent); color: oklch(0.99 0.004 var(--h)); box-shadow: 0 1px 3px oklch(0.4 0.17 var(--h) / 0.42); }
+    #status { margin-top: 8px; min-height: 18px; }
+    .ok { color: var(--good); } .bad { color: var(--bad); }
+    ul { padding-left: 16px; margin: 6px 0 0; max-height: 160px; overflow-y: auto; overflow-x: hidden; }
+    li { margin-bottom: 4px; }
+    .muted { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <h1>Job Search AI</h1>
+  <label for="appUrl">App address</label>
+  <input id="appUrl" type="text" placeholder="http://127.0.0.1:3717">
+  <label for="token">Extension token (from Settings)</label>
+  <input id="token" type="password" autocomplete="off">
+  <label class="row" style="color: var(--text)"><input id="enabled" type="checkbox"> Process approved applications every 2 minutes</label>
+  <div class="row">
+    <button id="save" class="primary">Save</button>
+    <button id="test">Check connection</button>
+    <button id="now">Run now</button>
+  </div>
+  <div id="status" role="status"></div>
+  <strong>Recent activity</strong>
+  <ul id="log"><li class="muted">Nothing yet.</li></ul>
+  <script src="popup.js"></script>
+</body>
+</html>

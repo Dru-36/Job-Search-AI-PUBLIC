@@ -1,0 +1,6 @@
+{
+  "searches": [
+    { "term": "AI product manager", "location": "India", "sites": ["linkedin", "indeed"], "results": 30, "hoursOld": 72, "countryIndeed": "India" },
+    { "term": "generative AI product manager", "location": "Remote", "sites": ["linkedin"], "results": 20, "hoursOld": 72 }
+  ]
+}

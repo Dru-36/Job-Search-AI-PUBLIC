@@ -1,0 +1,231 @@
+{
+  "name": "Your Name",
+  "contact": {
+    "firstName": "Your",
+    "lastName": "Name",
+    "email": "you@example.com",
+    "phone": "+91 90000 00000",
+    "location": "Bengaluru, India",
+    "linkedin": "https://www.linkedin.com/in/your-handle",
+    "website": ""
+  },
+  "headline": "Product Manager, AI products",
+  "summary": "Replace with 2–3 sentences: what you build, for whom, and the kind of role you want next.",
+  "roles": [
+    {
+      "id": "r1",
+      "company": "Your Current Company",
+      "title": "Product Manager",
+      "start": "2023-04",
+      "end": null,
+      "location": "Bengaluru"
+    },
+    {
+      "id": "r2",
+      "company": "Your Previous Company",
+      "title": "Product Manager",
+      "start": "2020-01",
+      "end": "2023-03",
+      "location": "Hyderabad"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "a1",
+      "roleId": "r1",
+      "text": "Replace with a real achievement: what you shipped, for whom, and what changed.",
+      "metric": "Replace with the real number, e.g. 30% faster cycle time"
+    },
+    {
+      "id": "a2",
+      "roleId": "r1",
+      "text": "Replace with a second achievement from the same role."
+    },
+    {
+      "id": "a3",
+      "roleId": "r2",
+      "text": "Replace with an achievement from your previous role."
+    }
+  ],
+  "skills": [
+    "Product strategy",
+    "LLM evaluation",
+    "Retrieval-augmented generation",
+    "Experimentation",
+    "Stakeholder management"
+  ],
+  "education": [
+    {
+      "school": "Your University",
+      "degree": "Your Degree",
+      "year": "2015"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Replace with your level, e.g. C2 or fluent"
+    },
+    {
+      "language": "Hindi",
+      "level": "Replace with your level, e.g. native"
+    }
+  ],
+  "standardAnswers": {
+    "work_authorization": "Authorized to work in India; would need sponsorship elsewhere.",
+    "sponsorship": "No sponsorship needed for roles in India.",
+    "notice_period": "30 days",
+    "salary_expectation": "Open to discussing based on the role's scope and band.",
+    "relocation": "Open to relocating within India.",
+    "remote_preference": "Remote or hybrid."
+  },
+  "includeTitleKeywords": [
+    "product manager",
+    "product lead",
+    "head of product",
+    "product owner"
+  ],
+  "excludeTitleKeywords": [
+    "intern",
+    "associate product",
+    "junior",
+    "marketing manager",
+    "sales"
+  ],
+  "locations": [
+    "remote",
+    "india",
+    "bengaluru",
+    "hyderabad",
+    "london"
+  ],
+  "remoteOk": true,
+  "mustHaves": [
+    "Owns an AI or ML product",
+    "Senior, staff, principal or lead level"
+  ],
+  "dealbreakers": [
+    "Pure project management role",
+    "Requires relocation outside your list"
+  ],
+  "tracks": [
+    {
+      "id": "ai-platform",
+      "name": "AI platform PM",
+      "titleKeywords": [
+        "platform",
+        "agent",
+        "llm",
+        "ai infrastructure",
+        "developer"
+      ],
+      "headline": "AI Product Manager, LLM platforms and evaluation",
+      "summary": "Replace with a 2–3 sentence summary for platform roles: what you've built for other teams, how you measured quality.",
+      "leadAchievementIds": [
+        "a2",
+        "a1"
+      ],
+      "skills": [
+        "LLM evaluation",
+        "Retrieval-augmented generation",
+        "Product strategy"
+      ]
+    },
+    {
+      "id": "healthtech",
+      "name": "HealthTech AI PM",
+      "titleKeywords": [
+        "health",
+        "healthtech",
+        "medical",
+        "clinic",
+        "patient"
+      ],
+      "headline": "AI Product Manager, generative AI for healthcare",
+      "summary": "Replace with a 2–3 sentence summary for healthcare roles: the problems you've solved with AI, and the impact.",
+      "leadAchievementIds": [
+        "a1"
+      ],
+      "skills": []
+    }
+  ],
+  "mobility": {
+    "homeCountry": "IN",
+    "remoteFromHome": true,
+    "homeMarket": {
+      "noticePeriodDays": 30
+    },
+    "targets": [
+      {
+        "country": "AU",
+        "mode": "relocate_sponsored",
+        "priority": 1
+      },
+      {
+        "country": "DE",
+        "mode": "relocate_sponsored",
+        "priority": 2
+      },
+      {
+        "country": "IE",
+        "mode": "relocate_sponsored",
+        "priority": 3
+      },
+      {
+        "country": "NL",
+        "mode": "relocate_sponsored",
+        "priority": 4
+      },
+      {
+        "country": "SG",
+        "mode": "relocate_sponsored",
+        "priority": 5
+      }
+    ],
+    "answersByCountry": {
+      "home": {
+        "work_authorization": "Yes, authorized to work in India.",
+        "sponsorship": "No sponsorship needed.",
+        "relocation": "Based in Bengaluru; open to relocating within India."
+      },
+      "remote": {
+        "work_authorization": "I would work remotely from India.",
+        "sponsorship": "No sponsorship needed: I'd work remotely from India.",
+        "relocation": "Not relocating; working remotely from India with good overlap with your time zone.",
+        "remote_preference": "Fully remote from India."
+      },
+      "SG": {
+        "work_authorization": "Not yet authorized to work in Singapore; I would need an Employment Pass.",
+        "sponsorship": "Yes, I would need an Employment Pass sponsorship.",
+        "relocation": "Yes, willing to relocate to Singapore."
+      },
+      "NL": {
+        "work_authorization": "Not yet authorized to work in the Netherlands; I would need a highly skilled migrant permit.",
+        "sponsorship": "Yes, I would need a highly skilled migrant permit sponsorship.",
+        "relocation": "Yes, willing to relocate to the Netherlands."
+      },
+      "AU": {
+        "work_authorization": "Not yet authorized to work in Australia; I would need a Skills in Demand (subclass 482) visa.",
+        "sponsorship": "Yes, I would need Skills in Demand (subclass 482) visa sponsorship.",
+        "relocation": "Yes, willing to relocate to Australia."
+      },
+      "IE": {
+        "work_authorization": "Not yet authorized to work in Ireland; I would need a Critical Skills Employment Permit.",
+        "sponsorship": "Yes, I would need a Critical Skills Employment Permit sponsorship.",
+        "relocation": "Yes, willing to relocate to Ireland."
+      },
+      "DE": {
+        "work_authorization": "Not yet authorized to work in Germany; I would need an EU Blue Card.",
+        "sponsorship": "Yes, I would need an EU Blue Card sponsorship.",
+        "relocation": "Yes, willing to relocate to Germany."
+      }
+    }
+  },
+  "cvSettings": {
+    "educationPlacement": "after_experience",
+    "noticeOnCv": false
+  },
+  "answerSettings": {
+    "expectedCtcOnlyWhenRequired": true
+  }
+}

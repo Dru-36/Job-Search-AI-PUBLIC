@@ -1,0 +1,16 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+# Personal data never leaves your machine
+data/
+profile/profile.json
+config/companies.json
+.env*
+config/search.json
+__pycache__/
+!.env.example
+config/boards.json
+.next-desktop/
+.claude/worktrees/
+

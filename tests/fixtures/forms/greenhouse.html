@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Apply - Acme</title></head>
+<body>
+<h1>Senior Product Manager, AI</h1>
+<form id="application_form" onsubmit="event.preventDefault(); document.body.innerHTML = '<h2>Thank you for applying to Acme!</h2>';">
+  <div class="field"><label for="first_name">First Name *</label><input id="first_name" name="job_application[first_name]" required></div>
+  <div class="field"><label for="last_name">Last Name *</label><input id="last_name" name="job_application[last_name]" required></div>
+  <div class="field"><label for="email">Email *</label><input id="email" type="email" required></div>
+  <div class="field"><label for="phone">Phone</label><input id="phone" type="tel"></div>
+  <div class="field"><label for="resume">Resume/CV *</label><input id="resume" type="file" required></div>
+  <div class="field"><label for="li">LinkedIn Profile</label><input id="li"></div>
+  <div class="field"><label for="q1">Do you need visa sponsorship? *</label>
+    <select id="q1" required><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="field"><label for="q2">Why do you want to work at Acme? *</label><textarea id="q2" required></textarea></div>
+  <div class="field"><label for="q3">What is your notice period?</label><input id="q3"></div>
+  <div class="field"><label><input type="checkbox" id="consent"> Keep me in mind for future roles</label></div>
+  <input type="hidden" name="token" value="x">
+  <button id="submit_app" type="submit">Submit Application</button>
+</form>
+</body></html>

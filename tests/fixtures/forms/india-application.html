@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Apply - Acme India</title></head>
+<body>
+<h1>Senior Product Manager, Bengaluru</h1>
+<form id="application-form" onsubmit="event.preventDefault(); document.body.innerHTML = '<h2>Thank you for applying</h2>';">
+  <div class="field"><label for="fn">Full Name *</label><input id="fn" required></div>
+  <div class="field"><label for="em">Email *</label><input id="em" type="email" required></div>
+  <div class="field"><label for="mob">Mobile Number *</label><input id="mob" type="tel" required></div>
+  <div class="field"><label for="cv">Upload Resume *</label><input id="cv" type="file" required></div>
+  <div class="field"><label for="cctc">Current CTC (Fixed + Variable) *</label><input id="cctc" required></div>
+  <div class="field"><label for="ectc">Expected salary *</label><input id="ectc" required></div>
+  <div class="field"><label for="sal">Salary</label><input id="sal"></div>
+  <div class="field"><label for="ccomp">Current annual compensation (in LPA)</label><input id="ccomp" type="number" step="0.1"></div>
+  <div class="field"><label for="np">How soon can you join? *</label>
+    <select id="np" required>
+      <option value="">Select</option>
+      <option value="imm">Immediate</option><option value="15">15 days</option><option value="30">30 days</option>
+      <option value="60">60 days</option><option value="90">90 days</option>
+    </select></div>
+  <div class="field"><label for="exp">Total experience (in years) *</label><input id="exp" required></div>
+  <div class="field"><label for="loc">Current location *</label><input id="loc" required></div>
+  <fieldset class="field">
+    <legend>Are you willing to relocate? *</legend>
+    <label><input type="radio" name="reloc" value="yes" required> Yes</label>
+    <label><input type="radio" name="reloc" value="no"> No</label>
+  </fieldset>
+  <button id="btn" type="submit">Submit</button>
+</form>
+</body></html>

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Job Search AI",
+  "version": "0.2.0",
+  "description": "Fills and submits job applications you approved at Gate 2 in your local Job Search AI app.",
+  "permissions": ["storage", "alarms", "tabs", "scripting"],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*",
+    "https://boards.greenhouse.io/*",
+    "https://job-boards.greenhouse.io/*",
+    "https://*.greenhouse.io/*",
+    "https://jobs.lever.co/*",
+    "https://jobs.ashbyhq.com/*",
+    "https://*.myworkdayjobs.com/*",
+    "https://www.linkedin.com/*",
+    "https://*.indeed.com/*",
+    "https://www.naukri.com/*",
+    "https://naukri.com/*",
+    "https://jobs.smartrecruiters.com/*",
+    "https://careers.smartrecruiters.com/*"
+  ],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Job Search AI" }
+}

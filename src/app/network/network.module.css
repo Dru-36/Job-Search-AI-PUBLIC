@@ -1,0 +1,14 @@
+.person { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; padding: 12px 0; flex-wrap: wrap; }
+.who { min-width: 0; flex: 1 1 220px; }
+.who strong { display: block; overflow-wrap: anywhere; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.row form { margin: 0; }
+.msg { width: 100%; min-height: 150px; }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
+@media (max-width: 640px) { .grid2 { grid-template-columns: minmax(0, 1fr); } }
+.flag { font-size: 13px; margin: 6px 0 0; }
+.flag.error { color: var(--bad); }
+.flag.warning { color: var(--warn); }
+.ask { scroll-margin-top: 80px; margin-bottom: 12px; }
+.head { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; align-items: baseline; }
+.who > span { display: block; }
